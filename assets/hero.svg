@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#07120F"/><stop offset=".48" stop-color="#10291F"/><stop offset="1" stop-color="#173B2D"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="0" cy="0" r="1" gradientTransform="matrix(410 190 -160 345 850 80)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#9BE5B8" stop-opacity=".45"/><stop offset="1" stop-color="#9BE5B8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="matrix(300 130 -140 323 260 340)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#4B9C79" stop-opacity=".35"/><stop offset="1" stop-color="#4B9C79" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="line" x1="130" y1="0" x2="1080" y2="390" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#D6F7E2" stop-opacity="0"/><stop offset=".5" stop-color="#A7E4BD" stop-opacity=".55"/><stop offset="1" stop-color="#D6F7E2" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="title" x1="350" y1="140" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#F0FFF4"/><stop offset="1" stop-color="#A9E2BE"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" stroke="#B7E9C8" stroke-opacity=".07" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+<rect width="1200" height="390" rx="24" fill="url(#glow1)"/>
+<rect width="1200" height="390" rx="24" fill="url(#glow2)"/>
+<ellipse cx="870" cy="92" rx="180" ry="72" fill="#9CE7B8" fill-opacity=".12" filter="url(#blur)"/>
+<ellipse cx="280" cy="350" rx="170" ry="58" fill="#4BBD8B" fill-opacity=".12" filter="url(#blur)"/>
+<path d="M0 292C180 220 260 356 430 278C600 200 700 120 870 190C1010 248 1080 220 1200 142" stroke="url(#line)" stroke-width="1.4"/>
+<path d="M0 316C180 244 260 380 430 302C600 224 700 144 870 214C1010 272 1080 244 1200 166" stroke="#A7E4BD" stroke-opacity=".12"/>
+<circle cx="930" cy="92" r="3" fill="#D8F8E2"/><circle cx="930" cy="92" r="12" stroke="#B7E9C8" stroke-opacity=".35"/>
+<circle cx="255" cy="112" r="2.5" fill="#D8F8E2"/><circle cx="255" cy="112" r="10" stroke="#B7E9C8" stroke-opacity=".25"/>
+<g opacity=".8">
+  <path d="M82 74h56M82 82h28M1060 306h58M1090 314h28" stroke="#A9DDBA" stroke-opacity=".45" stroke-linecap="round"/>
+  <path d="M104 55v22M115 55v12M1090 282v22M1101 282v12" stroke="#A9DDBA" stroke-opacity=".35"/>
+</g>
+<rect x="66" y="48" width="1068" height="294" rx="18" stroke="#B6EBC8" stroke-opacity=".18"/>
+<text x="600" y="91" fill="#9CCDB0" font-family="monospace" font-size="12" letter-spacing="4" text-anchor="middle">PORTFÓLIO DIGITAL  /  CIÊNCIA DA COMPUTAÇÃO</text>
+<text x="600" y="190" fill="url(#title)" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="600" letter-spacing="13" text-anchor="middle">KETLYN</text>
+<text x="600" y="231" fill="#B8DCC4" font-family="monospace" font-size="14" letter-spacing="3" text-anchor="middle">DESENVOLVIMENTO • BACKEND • TECNOLOGIA</text>
+<path d="M430 263H770" stroke="#9BDDB2" stroke-opacity=".45"/>
+<text x="600" y="292" fill="#91B8A0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">Curiosidade em movimento. Ideias ganhando forma em código.</text>
+<text x="88" y="318" fill="#76A88A" font-family="monospace" font-size="9" letter-spacing="2">KETLYN.DEV</text>
+<text x="1112" y="318" fill="#76A88A" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="end">EST. 2026</text>
+</svg>
